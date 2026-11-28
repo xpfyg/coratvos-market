@@ -1,0 +1,194 @@
+{
+  "schema": "coraos.market.v1",
+  "id": "coratvos-official-community",
+  "name": "CoraOS 官方社区应用市场源",
+  "description": "CoraOS 开放应用生态默认社区软件源，收录所有官方剥离维护的开源第三方 TV 应用仓库（coratvos-*）。",
+  "maintainer": "xpfyg",
+  "homepage": "https://github.com/xpfyg/coratvos-market",
+  "updatedAt": "2026-11-28T17:00:00Z",
+  "i18n": {
+    "zh-CN": {
+      "name": "CoraOS 官方社区应用市场源",
+      "description": "收录从 CoraOS 剥离的独立开源第三方大屏应用仓库（coratvos-*）"
+    },
+    "zh-TW": {
+      "name": "CoraOS 官方社群應用市場源",
+      "description": "收錄從 CoraOS 剝離的獨立開源第三方大螢幕應用倉庫（coratvos-*）"
+    },
+    "en": {
+      "name": "CoraOS Community Market Source",
+      "description": "Official decentralized community index hosting standalone coratvos-* open-source TV apps."
+    },
+    "ja": {
+      "name": "CoraOS コミュニティ公式マーケットソース",
+      "description": "CoraOS から分離されたオープンソースサードパーティアプリ（coratvos-*）公式リポジトリ一覧"
+    }
+  },
+  "apps": [
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩 TV",
+      "description": "Apple TV+ 大屏重绘 · 弹幕与选集联动。",
+      "category": "外部视频",
+      "version": "1.0.0",
+      "author": "xpfyg",
+      "license": "GPL-3.0-or-later",
+      "tint": "#FB7299",
+      "runtime": "web-channel",
+      "gitUrl": "https://github.com/xpfyg/coratvos-bilibili.git",
+      "repoUrl": "https://github.com/xpfyg/coratvos-bilibili",
+      "branch": "main",
+      "downloadUrl": "https://codeload.github.com/xpfyg/coratvos-bilibili/tar.gz/refs/heads/main",
+      "iconUrl": "https://raw.githubusercontent.com/xpfyg/coratvos-bilibili/main/assets/bg.svg",
+      "iconLayers": [
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-bilibili/main/assets/bg.svg", "depth": 0 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-bilibili/main/assets/front.svg", "depth": 1 }
+      ],
+      "minSystemVersion": "3.0.0",
+      "i18n": {
+        "zh-CN": { "name": "哔哩哔哩 TV", "description": "Apple TV+ 大屏重绘 · 弹幕与选集联动。", "category": "外部视频" },
+        "zh-TW": { "name": "嗶哩嗶哩 TV", "description": "Apple TV+ 大螢幕重繪 · 彈幕與選集聯動。", "category": "外部影音" },
+        "en": { "name": "Bilibili TV", "description": "10-foot cinema redesign with synced danmaku & episode controls.", "category": "Streaming" },
+        "ja": { "name": "Bilibili TV", "description": "大画面最適化 UI · 弾幕・エピソード連動再生。", "category": "動画配信" }
+      }
+    },
+    {
+      "id": "douban",
+      "name": "豆瓣电影",
+      "description": "豆瓣口碑热榜、Top 250、预告片与热评，一键联动 NAS 影院与全网片源。",
+      "category": "影视发现",
+      "version": "1.0.0",
+      "author": "xpfyg",
+      "license": "GPL-3.0-or-later",
+      "tint": "#2E963D",
+      "runtime": "cora-react",
+      "gitUrl": "https://github.com/xpfyg/coratvos-douban.git",
+      "repoUrl": "https://github.com/xpfyg/coratvos-douban",
+      "branch": "main",
+      "downloadUrl": "https://codeload.github.com/xpfyg/coratvos-douban/tar.gz/refs/heads/main",
+      "iconUrl": "https://raw.githubusercontent.com/xpfyg/coratvos-douban/main/assets/bg.svg",
+      "iconLayers": [
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-douban/main/assets/bg.svg", "depth": 0 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-douban/main/assets/mid.svg", "depth": 0.45 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-douban/main/assets/front.svg", "depth": 1 }
+      ],
+      "minSystemVersion": "3.0.0",
+      "i18n": {
+        "zh-CN": { "name": "豆瓣电影", "description": "高分榜单、影评与预告片大屏探索。", "category": "影视发现" },
+        "zh-TW": { "name": "豆瓣電影", "description": "高分榜單、影評與預告片大螢幕探索。", "category": "影視探索" },
+        "en": { "name": "Douban Movie", "description": "Curated charts, ratings & trailers built for the big screen.", "category": "Discovery" },
+        "ja": { "name": "豆瓣映画", "description": "人気ランキング・レビュー・予告編を大画面で探索。", "category": "映画情報" }
+      }
+    },
+    {
+      "id": "qishui-music",
+      "name": "汽水音乐",
+      "description": "Apple Music 沉浸黑胶舞台与逐字动态歌词 · 场景电台与个性化推荐。",
+      "category": "音乐娱乐",
+      "version": "1.0.0",
+      "author": "xpfyg",
+      "license": "GPL-3.0-or-later",
+      "tint": "#FA243C",
+      "runtime": "cora-react",
+      "gitUrl": "https://github.com/xpfyg/coratvos-qishui-music.git",
+      "repoUrl": "https://github.com/xpfyg/coratvos-qishui-music",
+      "branch": "main",
+      "downloadUrl": "https://codeload.github.com/xpfyg/coratvos-qishui-music/tar.gz/refs/heads/main",
+      "iconUrl": "https://raw.githubusercontent.com/xpfyg/coratvos-qishui-music/main/assets/bg.svg",
+      "iconLayers": [
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-qishui-music/main/assets/bg.svg", "depth": 0 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-qishui-music/main/assets/front.svg", "depth": 1.25 }
+      ],
+      "minSystemVersion": "3.0.0",
+      "i18n": {
+        "zh-CN": { "name": "汽水音乐", "description": "大屏沉浸音乐播放器 · 逐字歌词与后台常驻播控。", "category": "音乐娱乐" },
+        "zh-TW": { "name": "汽水音樂", "description": "大螢幕沉浸音樂播放器 · 逐字歌詞與背景播控。", "category": "音樂娛樂" },
+        "en": { "name": "Qishui Music", "description": "Immersive living-room music player with live lyrics & background control.", "category": "Music" },
+        "ja": { "name": "汽水音楽", "description": "歌詞同期・バックグラウンド操作対応の TV 音楽プレイヤー。", "category": "ミュージック" }
+      }
+    },
+    {
+      "id": "youtube-tv",
+      "name": "YouTube TV",
+      "description": "官方十尺大屏界面 · 纯遥控器焦点操控。",
+      "category": "流媒体",
+      "version": "1.0.0",
+      "author": "xpfyg",
+      "license": "GPL-3.0-or-later",
+      "tint": "#FF0033",
+      "runtime": "web-channel",
+      "gitUrl": "https://github.com/xpfyg/coratvos-youtube-tv.git",
+      "repoUrl": "https://github.com/xpfyg/coratvos-youtube-tv",
+      "branch": "main",
+      "downloadUrl": "https://codeload.github.com/xpfyg/coratvos-youtube-tv/tar.gz/refs/heads/main",
+      "iconUrl": "https://raw.githubusercontent.com/xpfyg/coratvos-youtube-tv/main/assets/bg.svg",
+      "iconLayers": [
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-youtube-tv/main/assets/bg.svg", "depth": 0 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-youtube-tv/main/assets/mid.svg", "depth": 0.5 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-youtube-tv/main/assets/front.svg", "depth": 1 }
+      ],
+      "minSystemVersion": "3.0.0",
+      "i18n": {
+        "zh-CN": { "name": "YouTube TV", "description": "官方十尺大屏界面 · 纯遥控器焦点操控。", "category": "流媒体" },
+        "zh-TW": { "name": "YouTube TV", "description": "官方十呎大螢幕介面 · 純遙控器焦點操控。", "category": "串流媒體" },
+        "en": { "name": "YouTube TV", "description": "Official 10-foot leanback interface driven by D-pad navigation.", "category": "Streaming" },
+        "ja": { "name": "YouTube TV", "description": "公式10フィート UI · リモコン十字キー操作に完全対応。", "category": "動画配信" }
+      }
+    },
+    {
+      "id": "iqiyi",
+      "name": "爱奇艺 TV",
+      "description": "网页会员直通 · 智能全屏嗅探。",
+      "category": "外部视频",
+      "version": "1.0.0",
+      "author": "xpfyg",
+      "license": "GPL-3.0-or-later",
+      "tint": "#00C35A",
+      "runtime": "web-channel",
+      "gitUrl": "https://github.com/xpfyg/coratvos-iqiyi.git",
+      "repoUrl": "https://github.com/xpfyg/coratvos-iqiyi",
+      "branch": "main",
+      "downloadUrl": "https://codeload.github.com/xpfyg/coratvos-iqiyi/tar.gz/refs/heads/main",
+      "iconUrl": "https://raw.githubusercontent.com/xpfyg/coratvos-iqiyi/main/assets/bg.svg",
+      "iconLayers": [
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-iqiyi/main/assets/bg.svg", "depth": 0 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-iqiyi/main/assets/front.svg", "depth": 1 }
+      ],
+      "minSystemVersion": "3.0.0",
+      "i18n": {
+        "zh-CN": { "name": "爱奇艺 TV", "description": "网页会员直通 · 智能全屏嗅探。", "category": "外部视频" },
+        "zh-TW": { "name": "愛奇藝 TV", "description": "網頁會員直通 · 智慧全螢幕偵測。", "category": "外部影音" },
+        "en": { "name": "iQIYI TV", "description": "Direct web membership playback with smart fullscreen capture.", "category": "Streaming" },
+        "ja": { "name": "iQIYI TV", "description": "Web 会員そのまま · スマート全画面プレイヤー検出。", "category": "動画配信" }
+      }
+    },
+    {
+      "id": "qqvideo",
+      "name": "腾讯视频",
+      "description": "极光视界 · 剧集选集与原生解码内核。",
+      "category": "外部视频",
+      "version": "1.0.0",
+      "author": "xpfyg",
+      "license": "GPL-3.0-or-later",
+      "tint": "#1684FC",
+      "runtime": "cora-react",
+      "gitUrl": "https://github.com/xpfyg/coratvos-qqvideo.git",
+      "repoUrl": "https://github.com/xpfyg/coratvos-qqvideo",
+      "branch": "main",
+      "downloadUrl": "https://codeload.github.com/xpfyg/coratvos-qqvideo/tar.gz/refs/heads/main",
+      "iconUrl": "https://raw.githubusercontent.com/xpfyg/coratvos-qqvideo/main/assets/bg.svg",
+      "iconLayers": [
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-qqvideo/main/assets/bg.svg", "depth": 0 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-qqvideo/main/assets/mid.svg", "depth": 0.45 },
+        { "src": "https://raw.githubusercontent.com/xpfyg/coratvos-qqvideo/main/assets/front.svg", "depth": 1 }
+      ],
+      "minSystemVersion": "3.0.0",
+      "i18n": {
+        "zh-CN": { "name": "腾讯视频", "description": "极光视界 · 剧集选集与原生解码内核。", "category": "外部视频" },
+        "zh-TW": { "name": "騰訊視頻", "description": "極光視界 · 劇集選集與原生解碼核心。", "category": "外部影音" },
+        "en": { "name": "Tencent Video", "description": "Aurora cinema view with episode picker & native playback kernel.", "category": "Streaming" },
+        "ja": { "name": "Tencent Video", "description": "高画質シネマ UI＆ネイティブデコード再生対応。", "category": "動画配信" }
+      }
+    }
+  ]
+}
