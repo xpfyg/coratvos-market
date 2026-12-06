@@ -5,7 +5,7 @@
   "description": "CoraOS 开放应用生态默认社区软件源，收录所有官方剥离维护的开源第三方 TV 应用仓库（coratvos-*）。",
   "maintainer": "xpfyg",
   "homepage": "https://github.com/xpfyg/coratvos-market",
-  "updatedAt": "2026-11-28T18:35:00Z",
+  "updatedAt": "2026-12-05T13:40:00Z",
   "i18n": {
     "zh-CN": {
       "name": "CoraOS 官方社区应用市场源",
@@ -30,11 +30,11 @@
       "name": "哔哩哔哩 TV",
       "description": "Apple TV+ 大屏重绘 · 弹幕与选集联动。",
       "category": "外部视频",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "author": "xpfyg",
       "license": "GPL-3.0-or-later",
       "tint": "#FB7299",
-      "runtime": "web-channel",
+      "runtime": "cora-react",
       "gitUrl": "https://github.com/xpfyg/coratvos-bilibili.git",
       "repoUrl": "https://github.com/xpfyg/coratvos-bilibili",
       "branch": "main",
